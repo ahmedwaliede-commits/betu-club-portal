@@ -1,16 +1,28 @@
-# React + Vite
+# BETU Tech & Innovation Club Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A university club portal web application built with **React**, **Vite**, and **Firebase Firestore** for exploring club activities, registering for events, applying to join committees, and sending contact messages.
 
-Currently, two official plugins are available:
+## Features
+- **Event Registration (`Register.jsx`):** Saves registrations to the `eventRegistrations` Firestore collection with input trimming, validation, and duplicate check by `studentId` and `eventName`.
+- **Club Applications (`JoinClub.jsx`):** Stores committee applications in the `clubApplications` collection.
+- **Contact Form (`Contact.jsx`):** Stores inquiries and messages in the `contactMessages` collection.
+- **Club Pages:** Includes Home, Events, Event Details, Committees, Members, News, About, Register, Join Club, and Contact views.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React & React Router
+- Vite
+- Firebase Firestore
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Install dependencies:
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+2. Run the development server:
+
+```bash
+npm run dev
+```
